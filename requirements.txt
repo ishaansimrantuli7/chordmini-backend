@@ -6,8 +6,8 @@
 # ============================================================================
 
 # Core Python dependencies (Updated to match local environment)
-numpy==1.26.4
-numba==0.59.1
+numpy==1.23.5
+numba==0.56.4
 scipy==1.13.1
 
 # ============================================================================
@@ -125,5 +125,4 @@ certifi==2025.1.31
 charset-normalizer==3.4.1
 idna==3.10
 urllib3==2.4.0
-librosa==0.10.1
 setuptools>=65.0.0
